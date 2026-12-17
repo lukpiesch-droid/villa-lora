@@ -1,0 +1,2 @@
+gateway|GL1.0.0-2026-12-17|firmware/villa_stoddard_lora_gateway_GL1.0.0-2026-12-17.bin|1125248|dd7cdf58c067e30da146225ce62319b2fda05cd0a9803ce371dd9dadeec59598|cbc7df660aa3faa94c5af743f67dc3756569a2e6c8c0c553c2f1fce8e3483404
+villa|V1.0.0-VILLALORA-2026-12-17|firmware/villa_stoddard_lora_villa_V1.0.0-VILLALORA-2026-12-17.bin|1150752|4890e0419e5bfc218f98caea6a8cefaf370d14d1ce81a3634ac2ac994e77dc0e|1486c4e386b059878420655bf97e26e845d5ddde28a31a48a67a22ff26533ac2
