@@ -1,0 +1,17 @@
+{
+  "name": "Villa Stoddard LoRa",
+  "short_name": "Villa LoRa",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07111c",
+  "theme_color": "#07111c",
+  "icons": [
+    {
+      "src": "https://lukpiesch-droid.github.io/tor/icon.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
