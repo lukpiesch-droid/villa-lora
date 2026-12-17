@@ -1,0 +1,32 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'de.villa.lora'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'de.villa.lora'
+        minSdk 29
+        targetSdk 34
+        versionCode 1
+        versionName '1.0.0'
+    }
+    signingConfigs {
+        release {
+            // Schluessel kommt aus den GitHub-Secrets (nie ins oeffentliche Repo)
+            storeFile file(System.getenv('VL_KEYSTORE') ?: '../release.jks')
+            storePassword System.getenv('VL_KEYSTORE_PW')
+            keyAlias 'villalora'
+            keyPassword System.getenv('VL_KEYSTORE_PW')
+        }
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.release
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
